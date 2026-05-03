@@ -24,5 +24,5 @@ I bridge the gap between silicon and software. My work primarily revolves around
 </div>
 
 ### 📫 Let's Connect
-*   **Company:** [SP Digital Systems](#) *(Add your website link here)*
-*   **LinkedIn:** [Piyush P. Pathrikar](#) *(Add your LinkedIn link here)*
+*   **Company:** [SP Digital Systems](#spdigitalsystems.com)
+*   **LinkedIn:** [Piyush P. Pathrikar](#)
