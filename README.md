@@ -22,7 +22,7 @@ I am passionate about bridging the gap between hardware and software. My work pr
 </p>
 
 ### 📫 Let's Connect
-*   **LinkedIn:** [Your LinkedIn URL](https://linkedin.com/in/piyush-pathrikar-261145376/)
+*   **LinkedIn:** [Piyush P. Pathrikar](https://linkedin.com/in/piyush-pathrikar-261145376/)
 *   **Website:** [SP Digital Systems / Portfolio](https://spdigitalsystems.com/home)
 *   **Email:** thewebserfer1234@gmail.com
 
